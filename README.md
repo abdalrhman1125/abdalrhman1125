@@ -41,25 +41,25 @@ A complete UVM testbench for an SPI slave FSM, checked against a Verilog golden 
 - SVA covers reset values, `rx_valid` timing, and FSM transitions (compiled under `` `ifdef SIM ``)
 - **1002 checks, 0 mismatches.** FSM state and transition coverage are 100 %
 
-### 🔷 [Synchronous FIFO Verification](https://github.com/abdalrhman1125/synchronous-fifo-verification)
-A class-based SystemVerilog testbench with a queue-based reference model, covergroups, and concurrent and immediate assertions.
-- Found and fixed **7 RTL bugs** (reset values, sequential underflow, `count` on simultaneous read and write)
-- **100 %** statement, branch, condition, toggle, assertion, and cover-directive coverage
-
 ### 🔷 [Pipelined 8-bit Microprocessor](https://github.com/mohamedSmoussa/Advanced-Microprocessor-Project) — team project
 An 8-bit, 5-stage pipelined processor (IF / ID / EX / MEM / WB) in Verilog.
 - A hazard unit handles **data forwarding** (EX/MEM and MEM/WB → EX) and **load-use stalls** with pipeline flush
 - Supports ZNCV flags, a stack (push/pop/call/ret), **interrupt handling** with flag save and restore, I/O ports, and 2-byte instructions
 - A controller FSM manages two-byte fetch, interrupt entry, and loop decisions
 
+### 🔷 [SPI Slave with Single-Port RAM](https://github.com/abdalrhman1125/SPI-Slave-With-Single-Port-RAM)
+An SPI slave and a 256-byte single-port RAM wrapper, implemented on FPGA.
+- Compares **one-hot, Gray, and binary** FSM encodings on setup and hold slack. One-hot gave the best result (6.645 ns setup slack)
+
+### 🔷 [Synchronous FIFO Verification](https://github.com/abdalrhman1125/synchronous-fifo-verification)
+A class-based SystemVerilog testbench with a queue-based reference model, covergroups, and concurrent and immediate assertions.
+- Found and fixed **7 RTL bugs** (reset values, sequential underflow, `count` on simultaneous read and write)
+- **100 %** statement, branch, condition, toggle, assertion, and cover-directive coverage
+
 ### 🔷 [DSP48A1 Slice — FPGA Implementation](https://github.com/abdalrhman1125/DSP48A1_FPGA_Implementation)
 An RTL model of the Spartan-6 **DSP48A1** slice: an 18-bit pre-adder, an 18×18 multiplier, and a 48-bit post-adder/accumulator, with cascade ports.
 - A parameterised pipeline register is available at every stage (A0/A1, B0/B1, C, D, M, P, OPMODE, CARRYIN), with SYNC or ASYNC reset
 - Verified in QuestaSim and implemented in Vivado
-
-### 🔷 [SPI Slave with Single-Port RAM](https://github.com/abdalrhman1125/SPI-Slave-With-Single-Port-RAM)
-An SPI slave and a 256-byte single-port RAM wrapper, implemented on FPGA.
-- Compares **one-hot, Gray, and binary** FSM encodings on setup and hold slack. One-hot gave the best result (6.645 ns setup slack)
 
 ---
 
