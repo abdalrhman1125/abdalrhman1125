@@ -5,7 +5,6 @@
 - 🔧 Designing digital systems in **Verilog / SystemVerilog**
 - 🧪 Verifying them with **UVM**, constrained-random stimulus, functional coverage, and **SVA**
 - 🏭 Taking designs through **Synthesis → Formality → DFT** with Synopsys tools
-- 🎓 Completed the **ASIC Diploma**, plus courses in **Digital Design** and **Digital Verification**
 
 ---
 
